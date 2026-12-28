@@ -75,3 +75,6 @@
 - `evidence/07-after-mutation-2-red.txt` — Làm hỏng lại chỗ 2 sau khi thêm test (`10/11 pass, 1 fail` — đỏ).
 - `evidence/08-after-mutation-3-red.txt` — Làm hỏng lại chỗ 3 sau khi thêm test (`10/11 pass, 1 fail` — đỏ).
 - `evidence/09-final-verification.txt` — Kiểm tra cuối cùng: `npm test` (`11/11 pass`) và `git status` / `git diff server src` sạch phần mã nguồn.
+- `evidence/screenshot-01-baseline-green.png` — Ảnh chụp kết quả chạy `npm test` ban đầu (`8/8 pass`).
+- `evidence/screenshot-02-mutations-red.png` — Ảnh chụp kết quả 3 lần làm hỏng lại đều báo đỏ (`10/11 pass, 1 fail`).
+- `evidence/screenshot-03-final-green-and-git-status.png` — Ảnh chụp kết quả `npm test` cuối cùng (`11/11 pass`) và `git status` sạch.
